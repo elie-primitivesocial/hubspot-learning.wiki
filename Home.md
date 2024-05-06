@@ -30,3 +30,7 @@ https://developers.hubspot.com/beta-docs/guides/cms/setup/getting-started-with-l
 
 look for design manager (cmd + k)
 
+
+## CMS
+How to inspect module names in website editor? 
+how to add menu?
