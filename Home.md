@@ -4,6 +4,8 @@ Hubspot academy: https://app.hubspot.com/academy/43722211/lessons/1054824/3271
 
 cms features: https://developers.hubspot.com/beta-docs/guides/cms/overview
 
+Market place: 
+https://app.hubspot.com/ecosystem/43722211/marketplace/website
 
 A theme is a collection of: 
 - templates: files that control layout and functionality of pages
@@ -18,3 +20,4 @@ types of hubspot modules:
 - Default modules: standard elements included by default in the CMS like rich text, heading, CTA, Hero
 - Theme modules: modules designed specifically for a theme, built by developers
 - Custom modules 
+
