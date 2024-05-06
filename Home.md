@@ -23,14 +23,12 @@ types of hubspot modules:
 - Theme modules: modules designed specifically for a theme, built by developers
 - Custom modules 
 
+## CMS
+How to inspect module names in website editor? 
+how to add menu?
 
 ## Local development with hubspot cli
 
 https://developers.hubspot.com/beta-docs/guides/cms/setup/getting-started-with-local-development
 
 look for design manager (cmd + k)
-
-
-## CMS
-How to inspect module names in website editor? 
-how to add menu?
