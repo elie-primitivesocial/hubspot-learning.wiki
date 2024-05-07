@@ -27,5 +27,12 @@ types of hubspot modules:
 - Go to primitive hubspot starterkit
    - Click on `use this template`=> `create new repository`
    - `git clone https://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@github.com/PrimitiveSocial/{repos}.git`
+   - `hs init` (get personal access key from hs account)
+   - Upload the website theme to hubspot `hs upload website-theme website-theme`
+   - run the watch command `hs watch  website-theme website-theme`
+   - in a new terminal, run the tailwind command `npx tailwindcss -i ./website-theme/css/main.css -o ./website-theme/css/output.css --watch`
+
+- Go to hubpot `content/website page` and `create new page`
+  - select theme: primitive start theme
 
 
