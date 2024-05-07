@@ -23,13 +23,9 @@ types of hubspot modules:
 - Theme modules: modules designed specifically for a theme, built by developers
 - Custom modules 
 
-## CMS
-How to inspect module names in website editor? 
-how to add menu?
+## Local development with hubspot cli and primitive starter theme
+- Go to primitive hubspot starterkit
+   - Click on `use this template`=> `create new repository`
+   - `git clone https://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@github.com/PrimitiveSocial/{repos}.git`
 
-## Local development with hubspot cli
-
-https://developers.hubspot.com/beta-docs/guides/cms/setup/getting-started-with-local-development
-
-look for design manager (cmd + k)
 
